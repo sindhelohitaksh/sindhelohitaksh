@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-labelledby="title desc">
+  <title id="title">Lohitaksh Sindhe</title>
+  <desc id="desc">RTL design and verification</desc>
+  <rect width="880" height="220" rx="18" fill="#f7f9fc"/>
+  <rect x="1" y="1" width="878" height="218" rx="17" fill="none" stroke="#d0d7de"/>
+  <g fill="none" stroke="#0969da" stroke-width="3" opacity=".22">
+    <path d="M40 170h90v-48h76v48h92"/>
+    <path d="M330 170h84v-72h82v72h84"/>
+    <path d="M612 170h86v-42h142"/>
+  </g>
+  <g fill="#0969da">
+    <circle cx="40" cy="170" r="5"/><circle cx="206" cy="170" r="5"/>
+    <circle cx="330" cy="170" r="5"/><circle cx="580" cy="170" r="5"/>
+    <circle cx="840" cy="170" r="5"/>
+  </g>
+  <text x="40" y="72" fill="#24292f" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="44" font-weight="700">LOHITAKSH SINDHE</text>
+  <text x="40" y="112" fill="#57606a" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="21">RTL DESIGN / VERIFICATION</text>
+  <text x="40" y="145" fill="#0969da" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16">signal clk; always @(posedge clk) begin</text>
+</svg>
