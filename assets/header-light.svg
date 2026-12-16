@@ -1,19 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-labelledby="title desc">
-  <title id="title">Lohitaksh Sindhe</title>
-  <desc id="desc">RTL design and verification</desc>
-  <rect width="880" height="220" rx="18" fill="#f7f9fc"/>
-  <rect x="1" y="1" width="878" height="218" rx="17" fill="none" stroke="#d0d7de"/>
-  <g fill="none" stroke="#0969da" stroke-width="3" opacity=".22">
-    <path d="M40 170h90v-48h76v48h92"/>
-    <path d="M330 170h84v-72h82v72h84"/>
-    <path d="M612 170h86v-42h142"/>
-  </g>
-  <g fill="#0969da">
-    <circle cx="40" cy="170" r="5"/><circle cx="206" cy="170" r="5"/>
-    <circle cx="330" cy="170" r="5"/><circle cx="580" cy="170" r="5"/>
-    <circle cx="840" cy="170" r="5"/>
-  </g>
-  <text x="40" y="72" fill="#24292f" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="44" font-weight="700">LOHITAKSH SINDHE</text>
-  <text x="40" y="112" fill="#57606a" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="21">RTL DESIGN / VERIFICATION</text>
-  <text x="40" y="145" fill="#0969da" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16">signal clk; always @(posedge clk) begin</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-label="Lohitaksh Sindhe - RTL design and verification">
+  <defs>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="239" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="24" y="22" width="4" height="94" rx="2" fill="#0969da"/>
+  <text x="42" y="38" font-size="11" font-weight="600" letter-spacing="2.4" fill="#0969da">RTL DESIGN · VERIFICATION</text>
+  <text x="40" y="76" font-size="34" font-weight="700" fill="#1f2328">Lohitaksh Sindhe</text>
+  <text x="42" y="98" font-size="13" fill="#57606a">B.Tech EEE · ABV-IIITM Gwalior · 2025–2029</text>
+  <text x="42" y="116" font-size="11.5" fill="#57606a">Verilog · SystemVerilog · Self-Checking Testbenches · Mutation CI</text>
+
+  <rect x="634" y="22" width="222" height="72" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="842" y="40" font-size="10" font-weight="600" letter-spacing="2.2" text-anchor="end" fill="#57606a">CURRENTLY</text>
+  <text x="842" y="62" font-size="15" font-weight="700" text-anchor="end" fill="#1f2328">RV32I 5-stage core</text>
+  <text x="842" y="80" font-size="11.5" text-anchor="end" fill="#0969da">next: async FIFO with CDC</text>
+
+  <line x1="24" y1="128" x2="856" y2="128" stroke="#d8dee4" stroke-width="1"/>
+  <line x1="88" y1="136" x2="88" y2="218" stroke="#e6edf3" stroke-width="1"/>
+  <line x1="184" y1="136" x2="184" y2="218" stroke="#e6edf3" stroke-width="1"/>
+  <line x1="280" y1="136" x2="280" y2="218" stroke="#e6edf3" stroke-width="1"/>
+  <line x1="376" y1="136" x2="376" y2="218" stroke="#e6edf3" stroke-width="1"/>
+  <line x1="472" y1="136" x2="472" y2="218" stroke="#e6edf3" stroke-width="1"/>
+  <line x1="568" y1="136" x2="568" y2="218" stroke="#e6edf3" stroke-width="1"/>
+  <line x1="664" y1="136" x2="664" y2="218" stroke="#e6edf3" stroke-width="1"/>
+  <line x1="760" y1="136" x2="760" y2="218" stroke="#e6edf3" stroke-width="1"/>
+  <line x1="856" y1="136" x2="856" y2="218" stroke="#e6edf3" stroke-width="1"/>
+
+  <text x="24" y="156" font-size="11" fill="#57606a">clk</text>
+  <text x="24" y="200" font-size="11" fill="#57606a">d[31:0]</text>
+
+  <path d="M88,162 L88,138 L112,138 L112,162 L136,162 L136,138 L160,138 L160,162 L184,162 L184,138 L208,138 L208,162 L232,162 L232,138 L256,138 L256,162 L280,162 L280,138 L304,138 L304,162 L328,162 L328,138 L352,138 L352,162 L376,162 L376,138 L400,138 L400,162 L424,162 L424,138 L448,138 L448,162 L472,162 L472,138 L496,138 L496,162 L520,162 L520,138 L544,138 L544,162 L568,162 L568,138 L592,138 L592,162 L616,162 L616,138 L640,138 L640,162 L664,162 L664,138 L688,138 L688,162 L712,162 L712,138 L736,138 L736,162 L760,162 L760,138 L784,138 L784,162 L808,162 L808,138 L832,138 L832,162 L856,162 L856,138" fill="none" stroke="#0969da" stroke-width="1.8"/>
+
+  <path d="M88,180 L268,180 L280,196 L268,212 L88,212 Z" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.3"/>
+  <text x="184" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="#0a3069">sync_fifo</text>
+
+  <path d="M280,196 L292,180 L460,180 L472,196 L460,212 L292,212 Z" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.3"/>
+  <text x="376" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="#0a3069">alu32</text>
+
+  <path d="M472,196 L484,180 L652,180 L664,196 L652,212 L484,212 Z" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.3"/>
+  <text x="568" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="#0a3069">fsm</text>
+
+  <path d="M664,196 L676,180 L844,180 L856,196 L844,212 L676,212 Z" fill="#ffffff" stroke="#0969da" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="760" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="#0969da">riscv (wip)</text>
 </svg>
