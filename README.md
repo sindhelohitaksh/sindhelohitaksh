@@ -14,11 +14,11 @@ Second-year B.Tech EEE at **ABV-IIITM Gwalior**, focusing on digital design and 
 
 ## Shipped RTL
 
-| Block | Verification & Coverage | Mutants | CI |
-| :--- | :--- | :---: | :---: |
-| [**`sync-fifo-verilog`**](https://github.com/sindhelohitaksh/sync-fifo-verilog) | Directed T1–T10 + 20,000 random cycles (`DEPTH=16`, `DEPTH=4`) | `4 / 4` | [![test](https://github.com/sindhelohitaksh/sync-fifo-verilog/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/sync-fifo-verilog/actions/workflows/test.yml) |
-| [**`alu32-sv`**](https://github.com/sindhelohitaksh/alu32-sv) | 10 ops + flags, 100,000 random vectors vs `ref_alu` | `5 / 5` | [![test](https://github.com/sindhelohitaksh/alu32-sv/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/alu32-sv/actions/workflows/test.yml) |
-| [**`fsm-seq-handshake`**](https://github.com/sindhelohitaksh/fsm-seq-handshake) | Overlapping Mealy detector + handshake FSM, 5,000 random cycles | `5 / 5` | [![test](https://github.com/sindhelohitaksh/fsm-seq-handshake/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/fsm-seq-handshake/actions/workflows/test.yml) |
+| Block | Verification | Mutants | CI |
+| :--- | :--- | :---: | :--- |
+| [**sync-fifo-verilog**](https://github.com/sindhelohitaksh/sync-fifo-verilog) | Directed T1–T10, 20k random cycles | `4 / 4` | [![test](https://github.com/sindhelohitaksh/sync-fifo-verilog/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/sync-fifo-verilog/actions/workflows/test.yml) |
+| [**alu32-sv**](https://github.com/sindhelohitaksh/alu32-sv) | 10 ops + flags, 100k random vectors | `5 / 5` | [![test](https://github.com/sindhelohitaksh/alu32-sv/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/alu32-sv/actions/workflows/test.yml) |
+| [**fsm-seq-handshake**](https://github.com/sindhelohitaksh/fsm-seq-handshake) | Mealy detector + FSM, 5k cycles | `5 / 5` | [![test](https://github.com/sindhelohitaksh/fsm-seq-handshake/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/fsm-seq-handshake/actions/workflows/test.yml) |
 
 ### [sync-fifo-verilog](https://github.com/sindhelohitaksh/sync-fifo-verilog)
 
