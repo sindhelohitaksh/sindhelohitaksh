@@ -49,4 +49,4 @@ HDLBits: all problems solved.
 
 Looking for an RTL design or verification internship for summer 2028.
 
-[LinkedIn](https://linkedin.com/in/lohitaksh-sindhe) &nbsp;·&nbsp; [premsai5142@gmail.com](mailto:premsai5142@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/lohitaksh-sindhe-a35a5b382/) &nbsp;·&nbsp; [premsai5142@gmail.com](mailto:premsai5142@gmail.com)
