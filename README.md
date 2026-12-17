@@ -19,6 +19,7 @@ Second-year B.Tech EEE at **ABV-IIITM Gwalior**, focusing on digital design and 
 | [**sync-fifo-verilog**](https://github.com/sindhelohitaksh/sync-fifo-verilog) | Directed T1–T10, 20k random cycles | `4 / 4` | [![test](https://github.com/sindhelohitaksh/sync-fifo-verilog/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/sync-fifo-verilog/actions/workflows/test.yml) |
 | [**alu32-sv**](https://github.com/sindhelohitaksh/alu32-sv) | 10 ops + flags, 100k random vectors | `5 / 5` | [![test](https://github.com/sindhelohitaksh/alu32-sv/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/alu32-sv/actions/workflows/test.yml) |
 | [**fsm-seq-handshake**](https://github.com/sindhelohitaksh/fsm-seq-handshake) | Mealy detector + FSM, 5k cycles | `5 / 5` | [![test](https://github.com/sindhelohitaksh/fsm-seq-handshake/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/fsm-seq-handshake/actions/workflows/test.yml) |
+| [**uart-tx-sv**](https://github.com/sindhelohitaksh/uart-tx-sv) | 8N1 valid/ready, 14.6k cycles | `5 / 5` | [![test](https://github.com/sindhelohitaksh/uart-tx-sv/actions/workflows/test.yml/badge.svg)](https://github.com/sindhelohitaksh/uart-tx-sv/actions/workflows/test.yml) |
 
 ### [sync-fifo-verilog](https://github.com/sindhelohitaksh/sync-fifo-verilog)
 
@@ -37,6 +38,12 @@ Parameterized single-clock FIFO with `full`, `empty`, and occupancy `count` flag
 `SystemVerilog` · [RTL](https://github.com/sindhelohitaksh/fsm-seq-handshake/blob/main/rtl/fsm_handshake.sv) · [Testbench](https://github.com/sindhelohitaksh/fsm-seq-handshake/blob/main/tb/tb_fsm_handshake.sv) · [Test Plan](https://github.com/sindhelohitaksh/fsm-seq-handshake/blob/main/docs/test_plan.md)
 
 Overlapping 4-bit Mealy sequence detector and parameterized `ready`/`busy`/`done` handshake FSM. Verified against cycle-accurate golden models over 5,000 fixed-seed random cycles, catching all five injected bugs.
+
+### [uart-tx-sv](https://github.com/sindhelohitaksh/uart-tx-sv)
+
+`SystemVerilog` · [RTL](https://github.com/sindhelohitaksh/uart-tx-sv/blob/main/rtl/uart_tx.sv) · [Testbench](https://github.com/sindhelohitaksh/uart-tx-sv/blob/main/tb/tb_uart_tx.sv) · [Test Plan](https://github.com/sindhelohitaksh/uart-tx-sv/blob/main/docs/test_plan.md)
+
+Parameterized 8N1 UART transmitter with `tx_valid`/`tx_ready` handshaking and zero-gap back-to-back frame streaming. Verified against cycle-accurate golden models and an 8N1 serial decoder across `DIV=8` and default `DIV=434` (`50 MHz` / `115200` baud) over 14,620 cycles, catching all five injected bugs.
 
 ---
 
